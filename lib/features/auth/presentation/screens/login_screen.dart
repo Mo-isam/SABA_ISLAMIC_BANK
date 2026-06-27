@@ -63,7 +63,7 @@ class LoginScreen extends StatelessWidget {
                                 l10n.welcomeMessage,
                                 style: const TextStyle(
                                   color: AppColors.primary,
-                                  fontSize: AppFontSize.s28,
+                                  fontSize: AppFontSize.s24 + 4,
                                   fontWeight: FontWeight.w500,
                                 ),
                               ),

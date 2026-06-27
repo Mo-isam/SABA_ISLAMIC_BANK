@@ -28,29 +28,16 @@ PreferredSizeWidget buildAppBar(BuildContext context) {
               child: SizedBox(
                 // width: 35,
                 // height: 35,
-                child: (context.watch<ServiceToggleCubit>().ishome())
-                    ? IconButton(
-                        onPressed: () {
-                          print("Exit");
-                          Navigator.pop(context);
-                        },
-                        icon: SvgPicture.asset(
-                          "assets/ficons/arrow_back_curved.svg",
-                          width: AppSizes.iconLarge,
-                        ),
-                      )
-                    : IconButton(
-                        onPressed: () {
-                          context.read<ServiceToggleCubit>().goBack();
-                          print('back');
-                        },
-                        icon: Icon(
-                          Symbols.keyboard_arrow_left,
-                          size: AppSizes.iconLarge,
-                          weight: 300,
-                          color: Colors.black,
-                        ),
-                      ),
+                child: IconButton(
+                  onPressed: () {
+                    print("Exit");
+                    Navigator.pop(context);
+                  },
+                  icon: SvgPicture.asset(
+                    "assets/ficons/arrow_back_curved.svg",
+                    width: AppSizes.iconLarge,
+                  ),
+                ),
               ),
             ),
 

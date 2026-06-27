@@ -9,7 +9,7 @@ class Title0 extends StatelessWidget {
     return Text(
       title,
       style: TextStyle(
-        color: AppColors.secondaryTextColor,
+        color: AppColors.primary,
         fontSize: 20,
         letterSpacing: 0.4,
 

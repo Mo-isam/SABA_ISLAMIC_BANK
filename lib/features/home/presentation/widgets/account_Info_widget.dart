@@ -1,9 +1,6 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:material_symbols_icons/symbols.dart';
-import 'package:testflutter/appicons_icons.dart';
+
 import 'package:testflutter/core/theme/app_colors.dart';
 import 'package:testflutter/core/theme/app_font_size.dart';
 import 'package:testflutter/core/theme/app_sizes.dart';
@@ -16,6 +13,10 @@ class AccountInfoWidget extends StatelessWidget {
     Color primaryColor = AppColors.primary;
     double accountBorderSize = AppSizes.lineW3;
 
+    String bankAccountNumber = '00000000000';
+    String accountType = "جـــــــــــــــــــــــــــــاري";
+    String balanceInAccount = "الرصيـــــــد المتـــــــــاح";
+    String balance = "YER ***********";
     return Container(
       margin: EdgeInsets.symmetric(horizontal: 8),
       child: Stack(
@@ -66,116 +67,117 @@ class AccountInfoWidget extends StatelessWidget {
                   ),
                 ),
                 Center(
-                  child: Container(
+                  child: SizedBox(
                     // color: Colors.amber,
                     width: 130,
                     child: Column(
                       // spacing: 6,
-                      // mainAxisSize: MainAxisSize.min,
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      mainAxisSize: MainAxisSize.min,
+                      // mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         AppSizes.gapH16,
-                        Flexible(
-                          flex: 1,
-                          child: Row(
-                            // crossAxisAlignment: CrossAxisAlignment.center,
-                            mainAxisSize: MainAxisSize.min,
+                        SizedBox(
+                          // color: Colors.amber,
+                          height: 100,
+                          child: Column(
+                            // spacing: 10,
+                            mainAxisSize: MainAxisSize.max,
+                            // mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
-                              Text("00000000000"),
-                              AppSizes.gapW8,
-                              SvgPicture.asset(
-                                "assets/ficons/accont.svg",
-                                height: AppSizes.iconSmall,
-                              ),
-                            ],
-                          ),
-                        ),
-                        Flexible(
-                          flex: 0,
-                          child: Stack(
-                            children: [
-                              Center(
-                                child: SizedBox(
-                                  child: Text(
-                                    "جـــــــــــــــــــــــــــــاري\nالرصيـــــــد المتـــــــــاح",
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: AppColors.primaryTextColor,
-                                      fontWeight: AppFontWeight.bold,
-                                      fontSize: AppFontSize.s14,
+                              SizedBox(
+                                // height: 20,
+                                child: Padding(
+                                  padding: EdgeInsetsGeometry.symmetric(
+                                    horizontal: 10,
+                                  ),
+                                  child: Directionality(
+                                    textDirection: TextDirection.ltr,
+                                    child: Row(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.spaceBetween,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.center,
+                                      children: [
+                                        SvgPicture.asset(
+                                          "assets/ficons/accont.svg",
+                                          height: AppSizes.iconSmall,
+                                        ),
+                                        Text(
+                                          bankAccountNumber,
+                                          textDirection: TextDirection.ltr,
+                                        ),
+                                      ],
                                     ),
                                   ),
                                 ),
                               ),
-                            ],
-                          ),
-                        ),
-                        // Flexible(flex: 2, child: Text(")),
+                              SizedBox(height: 4),
+                              Text(
+                                "$accountType\n$balanceInAccount",
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                  color: AppColors.primaryTextColor,
+                                  fontWeight: AppFontWeight.bold,
+                                  fontSize: AppFontSize.s14,
+                                ),
+                              ),
+                              SizedBox(height: 10),
 
-                        // SizedBox(height: 25),
-                        Flexible(
-                          flex: 1,
-                          child: Stack(
-                            clipBehavior: Clip.none,
-                            // mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Center(
-                                child: Container(
-                                  // height: 200,
-                                  // width: 100,
-                                  padding: EdgeInsets.symmetric(
-                                    horizontal: AppSizes.p8,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    border: Border.all(width: AppSizes.lineW1),
-                                    borderRadius: BorderRadius.circular(6),
-                                  ),
-                                  child: Row(
-                                    // mainAxisSize: MainAxisSize.min,
-                                    mainAxisAlignment:
-                                        MainAxisAlignment.spaceBetween,
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.center,
-                                    children: [
-                                      SizedBox(
+                              Container(
+                                // height: 200,
+                                // width: 100,
+                                padding: EdgeInsets.symmetric(
+                                  horizontal: AppSizes.p8,
+                                ),
+                                decoration: BoxDecoration(
+                                  border: Border.all(width: AppSizes.lineW1),
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                                child: Row(
+                                  // mainAxisSize: MainAxisSize.min,
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  crossAxisAlignment: CrossAxisAlignment.center,
+                                  children: [
+                                    SizedBox(
+                                      child: SvgPicture.asset(
+                                        "assets/ficons/bank.svg",
+                                        height: AppSizes.iconSmall - 5,
+                                      ),
+                                    ),
+                                    // Spacer(),
+                                    // AppSizes.gapW4,
+                                    SizedBox(
+                                      child: Text(
+                                        balance,
+                                        textDirection: TextDirection.ltr,
+                                        style: TextStyle(
+                                          color: AppColors.primaryTextColor,
+                                          fontSize: AppFontSize.s10,
+                                          fontWeight: AppFontWeight.semiBold,
+                                        ),
+                                      ),
+                                    ),
+
+                                    // AppSizes.gapW4,
+                                    SizedBox(
+                                      child: InkWell(
+                                        onTap: () {
+                                          print("accont");
+                                        },
                                         child: SvgPicture.asset(
-                                          "assets/ficons/bank.svg",
-                                          height: AppSizes.iconSmall - 5,
+                                          "assets/ficons/hide.svg",
+                                          height: AppSizes.iconSmall - 6,
                                         ),
                                       ),
-                                      // Spacer(),
-                                      // AppSizes.gapW4,
-                                      SizedBox(
-                                        child: Text(
-                                          "YER ***********",
-                                          textDirection: TextDirection.ltr,
-                                          style: TextStyle(
-                                            color: AppColors.primaryTextColor,
-                                            fontSize: AppFontSize.s10,
-                                            fontWeight: AppFontWeight.semiBold,
-                                          ),
-                                        ),
-                                      ),
-
-                                      // AppSizes.gapW4,
-                                      SizedBox(
-                                        child: InkWell(
-                                          onTap: () {
-                                            print("accont");
-                                          },
-                                          child: SvgPicture.asset(
-                                            "assets/ficons/hide.svg",
-                                            height: AppSizes.iconSmall - 6,
-                                          ),
-                                        ),
-                                      ),
-                                    ],
-                                  ),
+                                    ),
+                                  ],
                                 ),
                               ),
                             ],
                           ),
                         ),
+
                         AppSizes.gapH4,
                       ],
                     ),

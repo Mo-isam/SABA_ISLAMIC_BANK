@@ -27,6 +27,7 @@ class ServiceListStyleTwo extends StatelessWidget {
 
           shrinkWrap: true,
           children: [
+            // if(bankServiceList.)
             for (int i = 0; i < bankServiceList.length - 1; i++)
               Container(
                 decoration: BoxDecoration(

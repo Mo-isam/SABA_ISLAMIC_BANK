@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:testflutter/core/theme/app_sizes.dart';
 import 'package:testflutter/features/home/presentation/cubit/widget_bulder_cubit.dart';
 import 'package:testflutter/features/home/presentation/widgets/home_header.dart';
 import 'package:testflutter/features/home/presentation/widgets/service_list_stayle_one.dart';
@@ -96,13 +97,9 @@ class MyWidget extends StatelessWidget {
               child: Column(
                 children: [
                   HomeHeader(),
-                  SizedBox(height: 10),
+                  AppSizes.gapH12,
                   AccountsCardList(),
-
-                  // ServiceListStyleOne(),
                   ServiceStyleManager(),
-                  // ServiceListStyleOne(),
-                  // isToggled ? const ServiceListStyleOne() : const ServiceListStyleTwo(),
                 ],
               ),
             ),

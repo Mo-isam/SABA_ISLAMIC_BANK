@@ -22,7 +22,7 @@ class BankServicesData {
         title: l10n.transferBetweenMyAccounts,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/user_peer_transfer_flat.svg",
-        iconColor: AppColors.lightGreen,
+        iconColor: AppColors.sand,
         servicesCatalog: 0,
         ishome: false,
         children: [],
@@ -31,7 +31,6 @@ class BankServicesData {
         title: l10n.transferToAnotherCustomerAccount,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/user_peer_transfer.svg",
-        iconColor: AppColors.skyBlue,
         servicesCatalog: 1,
         ishome: false,
         children: [],
@@ -40,7 +39,7 @@ class BankServicesData {
         title: l10n.banking,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/cash_card_exchange.svg", // مسار افتراضي
-        iconColor: AppColors.lightGreen, // لون افتراضي
+        iconColor: AppColors.sand, // لون افتراضي
         servicesCatalog: 2,
         ishome: false,
         children: [],
@@ -49,7 +48,6 @@ class BankServicesData {
         title: l10n.openSubAccount,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/contract_signing_dollar.svg", // مسار افتراضي
-        iconColor: AppColors.skyBlue, // لون افتراضي
         servicesCatalog: 3,
         ishome: false,
         children: [],
@@ -58,7 +56,7 @@ class BankServicesData {
         title: l10n.labbaikDeposit,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/kaaba_islamic_icon.svg", // مسار افتراضي
-        iconColor: AppColors.lightGreen, // لون افتراضي
+        iconColor: AppColors.sand, // لون افتراضي
         servicesCatalog: 4,
         ishome: false,
         children: [],
@@ -68,7 +66,6 @@ class BankServicesData {
         subtitle: "سسس للي يسس",
         iconPath:
             "assets/ficons/financial_growth_investment.svg", // مسار افتراضي
-        iconColor: AppColors.skyBlue, // لون افتراضي
         servicesCatalog: 5,
         ishome: false,
         children: [],
@@ -77,7 +74,6 @@ class BankServicesData {
         title: l10n.accountStatement,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/invoice_bill_details.svg",
-        iconColor: AppColors.coralRed,
         servicesCatalog: 6,
         ishome: false,
         children: [],
@@ -86,7 +82,7 @@ class BankServicesData {
         title: l10n.currencyRatesIndex,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/currencyRatesIndex.svg", // مسار افتراضي
-        iconColor: AppColors.lightGreen, // لون افتراضي
+        iconColor: AppColors.sand, // لون افتراضي
         servicesCatalog: 7,
         ishome: false,
         children: [],
@@ -95,7 +91,6 @@ class BankServicesData {
         title: l10n.otherServices,
         subtitle: "سسس للي يسس",
         iconPath: "assets/ficons/stars_rating.svg", // مسار افتراضي
-        iconColor: AppColors.skyBlue, // لون افتراضي
         servicesCatalog: 8,
         ishome: false,
         children: [],
@@ -315,7 +310,7 @@ class BankServicesData {
         title: l10n.payPurchaseTitle,
         subtitle: l10n.pay,
         iconPath: "assets/ficons/shopping_cart_payment.svg",
-        iconColor: AppColors.lightGreen,
+        iconColor: AppColors.sand,
         servicesCatalog: 31,
         ishome: false,
         children: [],
@@ -335,7 +330,6 @@ class BankServicesData {
         title: l10n.rechargeBalance,
         subtitle: l10n.rechargeAndPayment,
         iconPath: "assets/ficons/rechargeAndPayment/mobile_success_check.svg",
-        iconColor: AppColors.skyBlue,
         servicesCatalog: 33,
         ishome: false,
         children: [
@@ -343,7 +337,6 @@ class BankServicesData {
             title: l10n.yemenMobile,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_yemen_mobile.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -352,7 +345,6 @@ class BankServicesData {
             title: l10n.sabafonBalance,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_sabafon.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -361,7 +353,6 @@ class BankServicesData {
             title: l10n.sabafonCategories,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_sabafon.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -370,7 +361,6 @@ class BankServicesData {
             title: l10n.rechargeBalance,
             subtitle: l10n.youBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_you_telecom.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -379,7 +369,6 @@ class BankServicesData {
             title: "YOU",
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_you_telecom.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -388,7 +377,6 @@ class BankServicesData {
             title: l10n.youPostpaid,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_you_telecom.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -397,7 +385,6 @@ class BankServicesData {
             title: l10n.yFawri,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_y_telecom.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -406,7 +393,6 @@ class BankServicesData {
             title: l10n.yPackages,
             subtitle: l10n.rechargeBalance,
             iconPath: "assets/ficons/rechargeAndPayment/logo_y_telecom.svg",
-            iconColor: AppColors.skyBlue,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -417,7 +403,6 @@ class BankServicesData {
         title: l10n.payPackages,
         subtitle: l10n.rechargeAndPayment,
         iconPath: "assets/ficons/rechargeAndPayment/mobile_receipt_invoice.svg",
-        iconColor: AppColors.coralRed,
         servicesCatalog: 33,
         ishome: false,
         children: [
@@ -425,7 +410,6 @@ class BankServicesData {
             title: l10n.prepaidYemenMobilePackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_yemen_mobile.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -435,7 +419,6 @@ class BankServicesData {
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_yemen_mobile.svg",
 
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -444,7 +427,6 @@ class BankServicesData {
             title: l10n.prepaidSabafonPackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_sabafon.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -453,7 +435,6 @@ class BankServicesData {
             title: l10n.postpaidSabafonPackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_sabafon.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -462,7 +443,6 @@ class BankServicesData {
             title: l10n.prepaidYouPackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_you_telecom.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -471,7 +451,6 @@ class BankServicesData {
             title: l10n.postpaidYouPackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_you_telecom.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -480,7 +459,6 @@ class BankServicesData {
             title: l10n.yPackages,
             subtitle: l10n.rechargeAndPayment,
             iconPath: "assets/ficons/rechargeAndPayment/logo_y_telecom.svg",
-            iconColor: AppColors.coralRed,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -492,7 +470,7 @@ class BankServicesData {
         subtitle: l10n.rechargeAndPayment,
         iconPath:
             "assets/ficons/rechargeAndPayment/international_call_telecom.svg",
-        iconColor: AppColors.lightGreen,
+        iconColor: AppColors.sand,
         servicesCatalog: 33,
         ishome: false,
         children: [
@@ -534,7 +512,6 @@ class BankServicesData {
         title: l10n.yemenServices,
         subtitle: l10n.rechargeAndPayment,
         iconPath: "assets/ficons/rechargeAndPayment/logo_yemen_mobile_4g.svg",
-        iconColor: AppColors.accentPurple,
         servicesCatalog: 33,
         ishome: false,
         children: [
@@ -543,7 +520,6 @@ class BankServicesData {
             subtitle: l10n.rechargeAndPayment,
             iconPath:
                 "assets/ficons/rechargeAndPayment/logo_yemen_mobile_4g.svg",
-            iconColor: AppColors.accentPurple,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -591,7 +567,6 @@ class BankServicesData {
         subtitle: l10n.rechargeAndPayment,
         iconPath:
             "assets/ficons/rechargeAndPayment/energy_electricity_bolt.svg",
-        iconColor: AppColors.accentPurple,
         servicesCatalog: 33,
         ishome: false,
         children: [
@@ -600,7 +575,6 @@ class BankServicesData {
             subtitle: l10n.waterAndElectricityBills,
             iconPath:
                 "assets/ficons/rechargeAndPayment/utility_electricity_bill_details.svg",
-            iconColor: AppColors.accentPurple,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -610,7 +584,6 @@ class BankServicesData {
             subtitle: l10n.waterAndElectricityBills,
             iconPath:
                 "assets/ficons/rechargeAndPayment/utility_water_bill_details.svg",
-            iconColor: AppColors.accentPurple,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -620,7 +593,6 @@ class BankServicesData {
             subtitle: l10n.waterAndElectricityBills,
             iconPath:
                 "assets/ficons/rechargeAndPayment/utility_electricity_bill_details.svg",
-            iconColor: AppColors.accentPurple,
             servicesCatalog: 33,
             ishome: false,
             children: [],
@@ -630,7 +602,6 @@ class BankServicesData {
             subtitle: l10n.waterAndElectricityBills,
             iconPath:
                 "assets/ficons/rechargeAndPayment/logo_pec_electricity.svg",
-            iconColor: AppColors.accentPurple,
             servicesCatalog: 33,
             ishome: false,
             children: [],

@@ -83,7 +83,7 @@ class MyApp extends StatelessWidget {
                         "Saba African Bank",
                         style: TextStyle(
                           fontSize: 10,
-                          color: AppColors.secondaryTextColor,
+                          color: AppColors.primary,
                           fontWeight: FontWeight.w700,
                           letterSpacing: 0.0, // 0pt (AV)
                           height: 1.8,
@@ -249,7 +249,7 @@ class AccountDisplay extends StatelessWidget {
                       child: Center(
                         child: Icon(
                           Icons.remove_red_eye_outlined,
-                          color: AppColors.accentMint,
+                          color: AppColors.primary,
                           size: 19.5,
                         ),
                       ),
@@ -259,7 +259,7 @@ class AccountDisplay extends StatelessWidget {
                   Text(
                     "Save Account",
                     style: TextStyle(
-                      color: AppColors.accentMint,
+                      color: AppColors.primary,
                       fontSize: 14,
                       fontWeight: FontWeight.w500,
                     ),
@@ -290,7 +290,7 @@ class AccountDisplay extends StatelessWidget {
                         Text(
                           "Dollar..",
                           style: TextStyle(
-                            color: AppColors.accentMint,
+                            color: AppColors.primary,
                             fontSize: 14,
                             fontWeight: FontWeight.bold,
                           ),
@@ -307,7 +307,7 @@ class AccountDisplay extends StatelessWidget {
                       child: Container(
                         // height: 27,
                         width: 1,
-                        color: AppColors.accentMint,
+                        color: AppColors.primary,
                       ),
                     ),
                   ),
@@ -411,7 +411,7 @@ class _FullScreenCardsState extends State<FullScreenCards> {
               dotHeight: 8,
               dotWidth: 8,
               dotColor: AppColors.inactiveDotColor,
-              activeDotColor: AppColors.lightGreen,
+              activeDotColor: AppColors.sand,
             ), // your preferred effect
             onDotClicked: (index) {},
           ),
@@ -489,7 +489,7 @@ class NavigationBar extends StatelessWidget {
                     width: 16.7,
                     height: 18.34,
                     colorFilter: ColorFilter.mode(
-                      AppColors.lightGreen,
+                      AppColors.sand,
                       BlendMode.srcIn,
                     ),
                   ),
@@ -503,7 +503,7 @@ class NavigationBar extends StatelessWidget {
                   height: 2.5,
 
                   decoration: BoxDecoration(
-                    color: AppColors.lightGreen,
+                    color: AppColors.sand,
                     borderRadius: BorderRadius.circular(100),
                   ),
                 ),

@@ -41,7 +41,7 @@ class NavBar extends StatelessWidget {
                     width: 16.7,
                     height: 18.34,
                     colorFilter: ColorFilter.mode(
-                      AppColors.lightGreen,
+                      AppColors.sand,
                       BlendMode.srcIn,
                     ),
                   ),
@@ -57,7 +57,7 @@ class NavBar extends StatelessWidget {
                   height: 2.5,
 
                   decoration: BoxDecoration(
-                    color: AppColors.lightGreen,
+                    color: AppColors.sand,
                     borderRadius: BorderRadius.circular(100),
                   ),
                 ),

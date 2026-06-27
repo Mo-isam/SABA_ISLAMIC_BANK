@@ -100,7 +100,7 @@ class _AccountsCardListState extends State<AccountsCardList> {
               dotHeight: 8,
               dotWidth: 8,
               dotColor: AppColors.inactiveDotColor,
-              activeDotColor: AppColors.lightGreen,
+              activeDotColor: AppColors.sand,
             ),
           ),
         ),

@@ -14,6 +14,7 @@ class HomeHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     String name = "عبد الحكيم محمد أحمد الفقية";
+    String imgpath = "assets/ficons/PHOTO.jpg";
     final l10n = AppLocalizations.of(context)!;
 
     return Column(
@@ -57,7 +58,7 @@ class HomeHeader extends StatelessWidget {
                       child: CircleAvatar(
                         radius:
                             23, // نصف القطر الداخلي للصورة (أصغر بمقدار سمك الإطار)
-                        backgroundImage: AssetImage("assets/ficons/PHOTO.jpg"),
+                        backgroundImage: AssetImage(imgpath),
                       ),
                     ),
                     SizedBox(

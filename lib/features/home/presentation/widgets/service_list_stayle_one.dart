@@ -15,19 +15,40 @@ class ServiceListStyleOne extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor:
-          AppColors.background, // يمكنك تغيير لون الخلفية حسب ثيم التطبيق
+    final isRtl = Directionality.of(context) == TextDirection.ltr;
 
-      body: Stack(
-        children: [
-          Positioned(
-            top: -70,
-            left: -80,
-            child: SvgPicture.asset("assets/ficons/back.svg", width: 250),
-          ),
-          Bodywidget(),
-        ],
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, result) {
+        bool? is_home = context.read<ServiceToggleCubit>().state.parint?.ishome;
+
+        if (is_home != null) {
+          if (is_home) {
+            context.read<ServiceToggleCubit>().goBack();
+            Navigator.pop(context);
+          } else {
+            context.read<ServiceToggleCubit>().goBack();
+          }
+        }
+      },
+
+      child: Scaffold(
+        backgroundColor:
+            AppColors.background, // يمكنك تغيير لون الخلفية حسب ثيم التطبيق
+
+        body: Stack(
+          children: [
+            PositionedDirectional(
+              top: -70,
+              end: -80,
+              child: Transform.flip(
+                flipX: isRtl,
+                child: SvgPicture.asset("assets/ficons/back.svg", width: 250),
+              ),
+            ),
+            Bodywidget(),
+          ],
+        ),
       ),
     );
   }
@@ -124,7 +145,7 @@ class Bodywidget extends StatelessWidget {
                         state.subtitle,
                         style: TextStyle(
                           color: AppColors.primary,
-                          fontSize: AppFontSize.s24,
+                          fontSize: AppFontSize.s20,
                           fontWeight: AppFontWeight.semiBold,
                         ),
                       ),
