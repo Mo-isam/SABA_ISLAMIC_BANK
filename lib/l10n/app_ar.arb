@@ -1,0 +1,894 @@
+{
+  "accountManagement": "إدارة الحساب",
+  "@accountManagement": {
+    "description": "Account Management"
+  },
+  "accountMerchantNo": "رقم حساب التاجر",
+  "@accountMerchantNo": {
+    "description": "Account Merchant No"
+  },
+  "accountNo": "رقم الحساب",
+  "@accountNo": {
+    "description": "Account No"
+  },
+  "accountStatement": "كشف الحساب",
+  "@accountStatement": {
+    "description": "Account Statement"
+  },
+  "accountStatementDetailed": "كشف حساب (مع إمكانية الفلتره والتصدير)",
+  "@accountStatementDetailed": {
+    "description": "Account Statement Detailed"
+  },
+  "accountTypeCurrent": "جاري",
+  "@accountTypeCurrent": {
+    "description": "Account Type Current"
+  },
+  "add": "إضافة",
+  "@add": {
+    "description": "Add"
+  },
+  "addAlert": "اضافة تنبية",
+  "@addAlert": {
+    "description": "Add Alert"
+  },
+  "addNewCashier": "إضافة كاشير جديد",
+  "@addNewCashier": {
+    "description": "Add New Cashier"
+  },
+  "adsl": "الإنترنت (ADSL)",
+  "@adsl": {
+    "description": "Adsl"
+  },
+  "alternativeAtmCard": "بطاقة صراف آلي بديلة",
+  "@alternativeAtmCard": {
+    "description": "Alternative Atm Card"
+  },
+  "amount": "المبلغ",
+  "@amount": {
+    "description": "Amount"
+  },
+  "applications": "تطبيقات",
+  "@applications": {
+    "description": "Applications"
+  },
+  "areYouSure": "هل أنت متأكد؟",
+  "@areYouSure": {
+    "description": "Are You Sure"
+  },
+  "atmCards": "بطاقات الصراف الآلي",
+  "@atmCards": {
+    "description": "Atm Cards"
+  },
+  "atmWithdrawalS": "السحب من الصراف الآلي (س)",
+  "@atmWithdrawalS": {
+    "description": "Atm Withdrawal S"
+  },
+  "atmWithdrawalY": "السحب من الصراف الآلي (ص)",
+  "@atmWithdrawalY": {
+    "description": "Atm Withdrawal Y"
+  },
+  "availableBalance": "الرصيد المتاح",
+  "@availableBalance": {
+    "description": "Available Balance"
+  },
+  "bankGuaranteeFullCover": "اصدار ضمان بنكي (سقف معين مع تغطية %100)",
+  "@bankGuaranteeFullCover": {
+    "description": "Bank Guarantee Full Cover"
+  },
+  "banking": "المصارفة",
+  "@banking": {
+    "description": "Banking"
+  },
+  "bankingServiceRequests": "طلبات الخدمات المصرفية",
+  "@bankingServiceRequests": {
+    "description": "Banking Service Requests"
+  },
+  "bankingServices": "خدمات بنكية",
+  "@bankingServices": {
+    "description": "Banking Services"
+  },
+  "beneficiaryMobile": "هاتف المستفيد",
+  "@beneficiaryMobile": {
+    "description": "Beneficiary Mobile"
+  },
+  "beneficiaryMobileNo": "رقم هاتف المستفيد",
+  "@beneficiaryMobileNo": {
+    "description": "Beneficiary Mobile No"
+  },
+  "billNo": "رقم الفاتورة",
+  "@billNo": {
+    "description": "Bill No"
+  },
+  "cancel": "إلغاء",
+  "@cancel": {
+    "description": "Cancel"
+  },
+  "cancelTransfer": "إلغاء الحوالة",
+  "@cancelTransfer": {
+    "description": "Cancel Transfer"
+  },
+  "cardManagement": "إدارة البطائق",
+  "@cardManagement": {
+    "description": "Card Management"
+  },
+  "cashWithdrawal": "السحب النقدي",
+  "@cashWithdrawal": {
+    "description": "Cash Withdrawal"
+  },
+  "changeAndPayYemenInternetPackage": " تغيير وسداد باقة انترنت يمن 4G",
+  "@changeAndPayYemenInternetPackage": {
+    "description": "Change And Pay Yemen Internet Package"
+  },
+  "changeAndPayYemenVoicePackage": "تغيير وسداد باقة صوت يمن 4G",
+  "@changeAndPayYemenVoicePackage": {
+    "description": "Change And Pay Yemen Voice Package"
+  },
+  "changeConfirmationCode": "تغيير رمز التأكيد",
+  "@changeConfirmationCode": {
+    "description": "Change Confirmation Code"
+  },
+  "changeLanguage": "تغيير اللغة",
+  "@changeLanguage": {
+    "description": "Change Language"
+  },
+  "changeYemenPackages": "تغيير باقات يمن 4G",
+  "@changeYemenPackages": {
+    "description": "Change Yemen Packages"
+  },
+  "chequeBook": "دفتر الشيكات",
+  "@chequeBook": {
+    "description": "Cheque Book"
+  },
+  "chequeBooksNo": "رقم دفاتر الشيكات",
+  "@chequeBooksNo": {
+    "description": "Cheque Books No"
+  },
+  "chooseAccount": "اختر الحساب",
+  "@chooseAccount": {
+    "description": "Choose Account"
+  },
+  "choosePoint": "اختر النقطة..",
+  "@choosePoint": {
+    "description": "Choose Point"
+  },
+  "commercialElectricityBills": "فواتير الكهرباء التجارية",
+  "@commercialElectricityBills": {
+    "description": "Commercial Electricity Bills"
+  },
+  "confirm": "تأكيد",
+  "@confirm": {
+    "description": "Confirm"
+  },
+  "confirmReactivatePoint": "هل أنت متأكد من إعادة تنشيط النقطة؟",
+  "@confirmReactivatePoint": {
+    "description": "Confirm Reactivate Point"
+  },
+  "createAccount": "إنشاء حساب",
+  "@createAccount": {
+    "description": "Create Account"
+  },
+  "creditCards": "البطاقات الائتمانية",
+  "@creditCards": {
+    "description": "Credit Cards"
+  },
+  "currencyRatesIndex": "مؤشر أسعار العملات",
+  "@currencyRatesIndex": {
+    "description": "Currency Rates Index"
+  },
+  "customerService": "خدمة العملاء",
+  "@customerService": {
+    "description": "Customer Service"
+  },
+  "digitalFinance": "التمويل الرقمي",
+  "@digitalFinance": {
+    "description": "Digital Finance"
+  },
+  "editCardLimit": "تعديل سقف البطاقة",
+  "@editCardLimit": {
+    "description": "Edit Card Limit"
+  },
+  "editPoint": "تعديل النقطة..",
+  "@editPoint": {
+    "description": "Edit Point"
+  },
+  "electricity": "الكهرباء",
+  "@electricity": {
+    "description": "Electricity"
+  },
+  "electronicCards": "البطائق الإلكترونية",
+  "@electronicCards": {
+    "description": "Electronic Cards"
+  },
+  "electronicsCard": "بطاقة إلكترونية",
+  "@electronicsCard": {
+    "description": "Electronics Card"
+  },
+  "enterSabaCashNumber": "أدخل رقم سبأ كاش",
+  "@enterSabaCashNumber": {
+    "description": "Enter Saba Cash Number"
+  },
+  "enterTransferNumber": "أدخل رقم التحويل",
+  "@enterTransferNumber": {
+    "description": "Enter Transfer Number"
+  },
+  "entertainmentServices": "خدمات الترفيه",
+  "@entertainmentServices": {
+    "description": "Entertainment Services"
+  },
+  "externalTransfers": "الحوالات الخارجية",
+  "@externalTransfers": {
+    "description": "External Transfers"
+  },
+  "fiberInternet": "انترنت فايبر",
+  "@fiberInternet": {
+    "description": "Fiber Internet"
+  },
+  "financialPosition": "الموقف المالي",
+  "@financialPosition": {
+    "description": "Financial Position"
+  },
+  "fingerprintLogin": "بصمة",
+  "@fingerprintLogin": {
+    "description": "Fingerprint Login"
+  },
+  "foreignTransferTitle": "حوالة خارجية..",
+  "@foreignTransferTitle": {
+    "description": "Foreign Transfer Title"
+  },
+  "foreignTransfers": "الحوالات الخارجية",
+  "@foreignTransfers": {
+    "description": "Foreign Transfers"
+  },
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "@forgotPassword": {
+    "description": "Forgot Password"
+  },
+  "fromAccount": "من حساب",
+  "@fromAccount": {
+    "description": "From Account"
+  },
+  "fromDate": "من",
+  "@fromDate": {
+    "description": "From Date"
+  },
+  "games": "العاب",
+  "@games": {
+    "description": "Games"
+  },
+  "governmentElectricityBills": "فواتير الكهرباء الحكومية",
+  "@governmentElectricityBills": {
+    "description": "Government Electricity Bills"
+  },
+  "hello": "مرحباً، يرجى تسجيل الدخول إلى حسابك",
+  "@hello": {
+    "description": "Hello"
+  },
+  "helloWorld": "مرحباً بالعالم!",
+  "@helloWorld": {
+    "description": "Hello World"
+  },
+  "inquireCardBalance": "استعلام عن رصيد البطاقة",
+  "@inquireCardBalance": {
+    "description": "Inquire Card Balance"
+  },
+  "inquireMyCards": "الاستعلام عن بطاقاتي",
+  "@inquireMyCards": {
+    "description": "Inquire My Cards"
+  },
+  "inquireTransferStatus": "استعلام عن حالة حوالة",
+  "@inquireTransferStatus": {
+    "description": "Inquire Transfer Status"
+  },
+  "internet": "الانترنت",
+  "@internet": {
+    "description": "Internet"
+  },
+  "internetAndLandline": "الأنترنت والهاتف الثابت",
+  "@internetAndLandline": {
+    "description": "Internet And Landline"
+  },
+  "internetCards": "بطائق نت",
+  "@internetCards": {
+    "description": "Internet Cards"
+  },
+  "investNow": "استثمر الأن",
+  "@investNow": {
+    "description": "Invest Now"
+  },
+  "labbaikDeposit": "وديعة لبيك",
+  "@labbaikDeposit": {
+    "description": "Labbaik Deposit"
+  },
+  "landline": "الهاتف الثابت",
+  "@landline": {
+    "description": "Landline"
+  },
+  "linkMyAccountWithCard": "ربط حسابي مع البطاقة",
+  "@linkMyAccountWithCard": {
+    "description": "Link My Account With Card"
+  },
+  "loginButton": "دخول",
+  "@loginButton": {
+    "description": "Login Button"
+  },
+  "logout": "تسجيل الخروج",
+  "@logout": {
+    "description": "Logout"
+  },
+  "managing": "الإدارة",
+  "@managing": {
+    "description": "Managing"
+  },
+  "maxBankStatementInterval": "أقصى مدة لكشف الحساب هي 30 يوماً",
+  "@maxBankStatementInterval": {
+    "description": "Max Bank Statement Interval"
+  },
+  "nameOfBeneficiary": "اسم المستفيد",
+  "@nameOfBeneficiary": {
+    "description": "Name Of Beneficiary"
+  },
+  "nameOfBeneficiaryCash": "اسم المستفيد",
+  "@nameOfBeneficiaryCash": {
+    "description": "Name Of Beneficiary Cash"
+  },
+  "nameOfPoint": "اسم النقطة:",
+  "@nameOfPoint": {
+    "description": "Name Of Point"
+  },
+  "newCashier": "كاشير جديد..",
+  "@newCashier": {
+    "description": "New Cashier"
+  },
+  "no": "رقم",
+  "@no": {
+    "description": "No"
+  },
+  "offlineLogin": "دخول بدون نت",
+  "@offlineLogin": {
+    "description": "Offline Login"
+  },
+  "ok": "موافق",
+  "@ok": {
+    "description": "Ok"
+  },
+  "onlinePurchase": "الشراء أونلاين",
+  "@onlinePurchase": {
+    "description": "Online Purchasing"
+  },
+  "openSubAccount": "فتح حساب فرعي",
+  "@openSubAccount": {
+    "description": "Open Sub Account"
+  },
+  "operationSuccessful": "شكراً لك.. تمت العملية بنجاح",
+  "@operationSuccessful": {
+    "description": "Operation Successful"
+  },
+  "operationsLog": "سجل العمليات",
+  "@operationsLog": {
+    "description": "Operations Log / Transaction History"
+  },
+  "otherServices": "خدمات أخرى",
+  "@otherServices": {
+    "description": "Other Services"
+  },
+  "ourSocialMediaPages": "صفحاتنا على منصات التواصل الاجتماعي",
+  "@ourSocialMediaPages": {
+    "description": "Our Social Media Pages"
+  },
+  "paid": "تم الدفع",
+  "@paid": {
+    "description": "Paid"
+  },
+  "papers": "أوراق",
+  "@papers": {
+    "description": "Papers"
+  },
+  "passwordPlaceholder": "أدخل كلمة المرور",
+  "@passwordPlaceholder": {
+    "description": "Password Placeholder"
+  },
+  "pay": "دفع",
+  "@pay": {
+    "description": "Pay"
+  },
+  "payCashTransferToAccount": "دفع حوالة نقدية للحساب",
+  "@payCashTransferToAccount": {
+    "description": "Pay Cash Transfer To Account"
+  },
+  "payElectricityBill": "دفع فاتورة الكهرباء",
+  "@payElectricityBill": {
+    "description": "Pay Electricity Bill"
+  },
+  "payFinancingInstallments": "سداد أقساط التمويل",
+  "@payFinancingInstallments": {
+    "description": "Pay Financing Installments"
+  },
+  "payNetAdsl": "دفع فاتورة الإنترنت ADSL",
+  "@payNetAdsl": {
+    "description": "Pay Net Adsl"
+  },
+  "payPackages": "سداد باقات",
+  "@payPackages": {
+    "description": "Pay Packages"
+  },
+  "payPurchaseTitle": "دفع المشتريات",
+  "@payPurchaseTitle": {
+    "description": "Pay Purchase Title"
+  },
+  "payPurchasesTitle": "دفع المشتريات",
+  "@payPurchasesTitle": {
+    "description": "Pay Purchases Title"
+  },
+  "payTransferToAccount": "دفع حوالة إلى حساب",
+  "@payTransferToAccount": {
+    "description": "Pay Transfer To Account"
+  },
+  "payments": "المدفوعات",
+  "@payments": {
+    "description": "Payments"
+  },
+  "paymentsServices": "خدمات المدفوعات",
+  "@paymentsServices": {
+    "description": "Payments Services"
+  },
+  "paymentsTitle": "المدفوعات..",
+  "@paymentsTitle": {
+    "description": "Payments Title"
+  },
+  "permanentCardSuspension": "إيقاف نهائي للبطاقة",
+  "@permanentCardSuspension": {
+    "description": "Permanent Card Suspension"
+  },
+  "phone": "الهاتف",
+  "@phone": {
+    "description": "Phone"
+  },
+  "phoneNo": "رقم الهاتف",
+  "@phoneNo": {
+    "description": "Phone No"
+  },
+  "pioneers": "رواد",
+  "@pioneers": {
+    "description": "Pioneers"
+  },
+  "pleaseLogin": "يرجى تسجيل الدخول إلى حسابك",
+  "@pleaseLogin": {
+    "description": "Please Login"
+  },
+  "point": "النقطة",
+  "@point": {
+    "description": "Point"
+  },
+  "pointActivated": "تم تنشيط النقطة الخاصة بك",
+  "@pointActivated": {
+    "description": "Point Activated"
+  },
+  "pointNoDefault": "رقم النقطة.. الافتراضي..",
+  "@pointNoDefault": {
+    "description": "Point No Default"
+  },
+  "pointsReports": "تقارير النقاط",
+  "@pointsReports": {
+    "description": "Points Reports"
+  },
+  "postpaidSabafonPackages": "باقات فوترة- سبأ فون",
+  "@postpaidSabafonPackages": {
+    "description": "Postpaid Sabafon Packages"
+  },
+  "postpaidYemenMobilePackages": "باقات فوترة- يمن موبايل",
+  "@postpaidYemenMobilePackages": {
+    "description": "Postpaid Yemen Mobile Packages"
+  },
+  "postpaidYouPackages": "باقات فوترة- YOU",
+  "@postpaidYouPackages": {
+    "description": "Postpaid You Packages"
+  },
+  "prepaidSabafonPackages": "باقات دفع مسبق- سبأ فون",
+  "@prepaidSabafonPackages": {
+    "description": "Prepaid Sabafon Packages"
+  },
+  "prepaidYemenMobilePackages": "دفع مسبق- يمن موبايل باقات",
+  "@prepaidYemenMobilePackages": {
+    "description": "Prepaid Yemen Mobile Packages"
+  },
+  "prepaidYouPackages": "باقات دفع مسبق- YOU",
+  "@prepaidYouPackages": {
+    "description": "Prepaid You Packages"
+  },
+  "privacyAndSecurity": "الخصوصية والامان",
+  "@privacyAndSecurity": {
+    "description": "Privacy And Security"
+  },
+  "publicElectricityCorporationPrepaid": "المؤسسة العامة للكهرباء والدفع المسبق",
+  "@publicElectricityCorporationPrepaid": {
+    "description": "Public Electricity Corporation Prepaid"
+  },
+  "purchaseCode": "كود الشراء",
+  "@purchaseCode": {
+    "description": "Purchase Code"
+  },
+  "readyToPay": "جاهز للدفع",
+  "@readyToPay": {
+    "description": "Ready To Pay"
+  },
+  "realEstateInvestmentAndFinance": "الاستثمار والتمويل العقاري",
+  "@realEstateInvestmentAndFinance": {
+    "description": "Real Estate Investment And Finance"
+  },
+  "receiveForeignTransferToAccount": "استلام حوالة خارجية الى الحساب",
+  "@receiveForeignTransferToAccount": {
+    "description": "Receive Foreign Transfer To Account"
+  },
+  "rechargeAndPayment": "الشحن والسداد",
+  "@rechargeAndPayment": {
+    "description": "Recharge and Payment"
+  },
+  "rechargeBalance": "شحن الرصيد",
+  "@rechargeBalance": {
+    "description": "Recharge Balance"
+  },
+  "reports": "التقارير",
+  "@reports": {
+    "description": "Reports"
+  },
+  "requestAppCancellation": "طلب إلغاء التطبيق",
+  "@requestAppCancellation": {
+    "description": "Request App Cancellation"
+  },
+  "requestBankGuarantee": "طلب اصدار ضمان بنك",
+  "@requestBankGuarantee": {
+    "description": "Request Bank Guarantee"
+  },
+  "requestBankingServices": "طلب الخدمات المصرفية",
+  "@requestBankingServices": {
+    "description": "Request Banking Services"
+  },
+  "requestCardInvoice": "طلب فاتورة بطاقة",
+  "@requestCardInvoice": {
+    "description": "Request Card Invoice"
+  },
+  "requestCashWithdrawal": "طلب سحب نقدي",
+  "@requestCashWithdrawal": {
+    "description": "Request Cash Withdrawal"
+  },
+  "requestFinancing": "طلب الحصول على تمويل",
+  "@requestFinancing": {
+    "description": "Request Financing"
+  },
+  "requestForeignTransfer": "طلب حوالة خارجية",
+  "@requestForeignTransfer": {
+    "description": "Request Foreign Transfer"
+  },
+  "requestInvoice": "طلب فاتورة",
+  "@requestInvoice": {
+    "description": "Request Invoice"
+  },
+  "requestNewCard": "طلب بطاقة جديدة",
+  "@requestNewCard": {
+    "description": "Request New Card"
+  },
+  "requestNewVirtualCard": "طلب بطاقة افتراضية جديدة",
+  "@requestNewVirtualCard": {
+    "description": "Request New Virtual Card"
+  },
+  "requestTitle": "طلب..",
+  "@requestTitle": {
+    "description": "Request Title"
+  },
+  "sabaAfricanBank": "بنك سبأ الأفريقي",
+  "@sabaAfricanBank": {
+    "description": "Saba African Bank"
+  },
+  "sabaExpress": "سبأ إكسبرس",
+  "@sabaExpress": {
+    "description": "Saba Express"
+  },
+  "sabaExpressTitle": "سبأ إكسبرس..",
+  "@sabaExpressTitle": {
+    "description": "Saba Express Title"
+  },
+  "sabaPay": "سبأ باي",
+  "@sabaPay": {
+    "description": "Saba Pay"
+  },
+  "sabafonBalance": "سبأفون رصيد",
+  "@sabafonBalance": {
+    "description": "Sabafon Balance"
+  },
+  "sabafonCategories": "سبأفون فئات",
+  "@sabafonCategories": {
+    "description": "Sabafon Categories"
+  },
+  "save": "حفظ",
+  "@save": {
+    "description": "Save"
+  },
+  "savePdf": "حفظ PDF",
+  "@savePdf": {
+    "description": "Save Pdf"
+  },
+  "savePdfOrSendEmail": "يمكنك حفظ ملف PDF أو إرساله إلى البريد الإلكتروني",
+  "@savePdfOrSendEmail": {
+    "description": "Save Pdf Or Send Email"
+  },
+  "selectPointNo": "حدد رقم النقطة",
+  "@selectPointNo": {
+    "description": "Select Point No"
+  },
+  "send": "إرسال",
+  "@send": {
+    "description": "Send"
+  },
+  "sendByTitle": "إرسال عبر..",
+  "@sendByTitle": {
+    "description": "Send By Title"
+  },
+  "sendCashTransfersByName": "ارسال حوالات نقدية باسم",
+  "@sendCashTransfersByName": {
+    "description": "Send Cash Transfers By Name"
+  },
+  "sendEmail": "إرسال بريد إلكتروني",
+  "@sendEmail": {
+    "description": "Send Email"
+  },
+  "sendMoneyToSomalia": "إرسال أموال إلى الصومال..",
+  "@sendMoneyToSomalia": {
+    "description": "Send Money To Somalia"
+  },
+  "sendMoneyToYemen": "إرسال أموال إلى اليمن..",
+  "@sendMoneyToYemen": {
+    "description": "Send Money To Yemen"
+  },
+  "sendShiftTransfers": " ارسال حوالات shift",
+  "@sendShiftTransfers": {
+    "description": "Send Shift Transfers"
+  },
+  "sendToTheWorldByTitle": "إرسال للعالم عبر..",
+  "@sendToTheWorldByTitle": {
+    "description": "Send To The World By Title"
+  },
+  "sendTransfer": "إرسال حوالة",
+  "@sendTransfer": {
+    "description": "Send Transfer"
+  },
+  "sendWesternUnionTransfers": "ارسال حوالات ويسترن يوينون",
+  "@sendWesternUnionTransfers": {
+    "description": "Send Western Union Transfers"
+  },
+  "sendingCash": "إرسال نقد",
+  "@sendingCash": {
+    "description": "Sending Cash"
+  },
+  "sendingCashWireToName": "إرسال حوالة نقدية بالاسم",
+  "@sendingCashWireToName": {
+    "description": "Sending Cash Wire To Name"
+  },
+  "servicesTitle": "الخدمات..",
+  "@servicesTitle": {
+    "description": "Services Title"
+  },
+  "shareApplication": "شارك التطبيق",
+  "@shareApplication": {
+    "description": "Share Application"
+  },
+  "shift": "شفت (SHIFT)",
+  "@shift": {
+    "description": "Shift"
+  },
+  "sibaPay": "سبأ باي",
+  "@sibaPay": {
+    "description": "Siba Pay"
+  },
+  "sibaRemit": "سبأ تحويل",
+  "@sibaRemit": {
+    "description": "Siba Remit"
+  },
+  "somalia": "الصومال",
+  "@somalia": {
+    "description": "Somalia"
+  },
+  "statementTitle": "كشف..",
+  "@statementTitle": {
+    "description": "Statement Title"
+  },
+  "statusOfTransfer": "حالة الحوالة",
+  "@statusOfTransfer": {
+    "description": "Status Of Transfer"
+  },
+  "stopPoint": "إيقاف النقطة",
+  "@stopPoint": {
+    "description": "Stop Point"
+  },
+  "supportAndHelp": "الدعم والمساعدة",
+  "@supportAndHelp": {
+    "description": "Support And Help"
+  },
+  "suspensionAtmCard": "إيقاف بطاقة صراف آلي",
+  "@suspensionAtmCard": {
+    "description": "Suspension Atm Card"
+  },
+  "temporaryCardSuspension": "إيقاف مؤقت للبطاقة",
+  "@temporaryCardSuspension": {
+    "description": "Temporary Card Suspension"
+  },
+  "termsAndConditions": "الشروط والاحكام",
+  "@termsAndConditions": {
+    "description": "Terms And Conditions"
+  },
+  "thankYou": "شكراً لك..",
+  "@thankYou": {
+    "description": "Thank You"
+  },
+  "theFees": "الرسوم",
+  "@theFees": {
+    "description": "The Fees"
+  },
+  "thisTransfer": "هذا التحويل ",
+  "@thisTransfer": {
+    "description": "This Transfer"
+  },
+  "toAccount": "إلى حساب",
+  "@toAccount": {
+    "description": "To Account"
+  },
+  "toDate": "إلى",
+  "@toDate": {
+    "description": "To Date"
+  },
+  "topUpCardBalance": "تغذية رصيد البطاقة",
+  "@topUpCardBalance": {
+    "description": "Top Up Card Balance"
+  },
+  "transfer": "تحويل",
+  "@transfer": {
+    "description": "Transfer"
+  },
+  "transferBetweenMyAccounts": "التحويل بين حساباتي",
+  "@transferBetweenMyAccounts": {
+    "description": "Transfer Between My Accounts"
+  },
+  "transferCancel": "تم إلغاء التحويل",
+  "@transferCancel": {
+    "description": "Transfer Cancel"
+  },
+  "transferNo": "رقم التحويل",
+  "@transferNo": {
+    "description": "Transfer No"
+  },
+  "transferStatus": "حالة التحويل",
+  "@transferStatus": {
+    "description": "Transfer Status"
+  },
+  "transferThroughAccount": "تحويل عبر الحساب",
+  "@transferThroughAccount": {
+    "description": "Transfer Through Account"
+  },
+  "transferTitle": "تحويل..",
+  "@transferTitle": {
+    "description": "Transfer Title"
+  },
+  "transferToAnotherAccount": "تحويل إلى حساب آخر",
+  "@transferToAnotherAccount": {
+    "description": "Transfer To Another Account"
+  },
+  "transferToAnotherCustomerAccount": "التحويل الى حساب عميل آخر",
+  "@transferToAnotherCustomerAccount": {
+    "description": "Transfer To Another Customer Account"
+  },
+  "transferToBanks": "تحويل الى البنوك",
+  "@transferToBanks": {
+    "description": "Transfer To Banks"
+  },
+  "transferToWallets": "تحويل الى المحافظ",
+  "@transferToWallets": {
+    "description": "Transfer To Wallets"
+  },
+  "transfersToBanksAndWallets": "تحويلات لبنوك ومحافظ إلكترونية",
+  "@transfersToBanksAndWallets": {
+    "description": "Transfers To Banks And Wallets"
+  },
+  "unifiedFastTransfers": "حوالات سريعة الموحدة",
+  "@unifiedFastTransfers": {
+    "description": "Unified Fast Transfers"
+  },
+  "updateApplication": "تحديث التطبيق",
+  "@updateApplication": {
+    "description": "Update Application"
+  },
+  "useFingerprintForLogin": "استخدام البصمه لتسجيل الدخول",
+  "@useFingerprintForLogin": {
+    "description": "Use Fingerprint For Login"
+  },
+  "useFingerprintToConfirmTransactions": "استخدام البصمه لتأكيد العمليات",
+  "@useFingerprintToConfirmTransactions": {
+    "description": "Use Fingerprint To Confirm Transactions"
+  },
+  "usernamePlaceholder": "أدخل رقم المستخدم",
+  "@usernamePlaceholder": {
+    "description": "Username Placeholder"
+  },
+  "water": "المياه",
+  "@water": {
+    "description": "Water"
+  },
+  "waterAndElectricityBills": "فواتير الماء والكهرباء",
+  "@waterAndElectricityBills": {
+    "description": "Water And Electricity Bills"
+  },
+  "waterBills": "فواتير المياه",
+  "@waterBills": {
+    "description": "Water Bills"
+  },
+  "websurferInternetCards": "بطاقات الانترنتWebsurfer",
+  "@websurferInternetCards": {
+    "description": "Websurfer Internet Cards"
+  },
+  "welcomeMessage": "مرحباً بك دوماً",
+  "@welcomeMessage": {
+    "description": "Welcome Message"
+  },
+  "willStopPointNo": "سيتم إيقاف النقطة رقم",
+  "@willStopPointNo": {
+    "description": "Will Stop Point No"
+  },
+  "wireToName": "حوالة باسم",
+  "@wireToName": {
+    "description": "Wire To Name"
+  },
+  "withdrawCardBalance": "سحب رصيد من البطاقة",
+  "@withdrawCardBalance": {
+    "description": "Withdraw Card Balance"
+  },
+  "withdrawTransferWithoutCardATM": "صرف حوالة بدون بطاقة (عبر الصراف الآلي)",
+  "@withdrawTransferWithoutCardATM": {
+    "description": "Withdraw Transfer Without Card A T M"
+  },
+  "writeYourEmailAddress": "اكتب عنوان بريدك الإلكتروني",
+  "@writeYourEmailAddress": {
+    "description": "Write Your Email Address"
+  },
+  "yBalance": "واي رصيد",
+  "@yBalance": {
+    "description": "Y Balance"
+  },
+  "yFawri": "واي فوري",
+  "@yFawri": {
+    "description": "Y Fawri"
+  },
+  "yPackages": "واي باقات",
+  "@yPackages": {
+    "description": "Y Packages"
+  },
+  "yemen": "اليمن",
+  "@yemen": {
+    "description": "Yemen"
+  },
+  "yemenCallCredit": " رصيد اتصال يمن 4G",
+  "@yemenCallCredit": {
+    "description": "Yemen Call Credit"
+  },
+  "yemenMobile": "يمن موبايل",
+  "@yemenMobile": {
+    "description": "Yemen Mobile"
+  },
+  "yemenPackages": "باقات يمن 4G",
+  "@yemenPackages": {
+    "description": "Yemen Packages"
+  },
+  "yemenServices": "خدمات يمن 4G ",
+  "@yemenServices": {
+    "description": "Yemen Services"
+  },
+  "yemenWifiService": "يمن واي فاي",
+  "@yemenWifiService": {
+    "description": "Yemen Wifi Service"
+  },
+  "youBalance": "YOU رصيد",
+  "@youBalance": {
+    "description": "You Balance"
+  },
+  "youPostpaid": "YOU فوترة",
+  "@youPostpaid": {
+    "description": "You Postpaid"
+  }
+}

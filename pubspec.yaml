@@ -1,0 +1,50 @@
+name: testflutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  flutter_svg: ^2.2.4
+  smooth_page_indicator: ^2.0.1
+  material_symbols_icons: ^4.2700.0
+  equatable: ^2.0.8
+  flutter_bloc: ^9.1.1
+  provider: ^6.1.5+1
+  google_fonts: ^8.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/Finaly_icons/
+    - assets/ficons/
+    - assets/ficons/rechargeAndPayment/
+    - assets/ficons/externalTransfers/
+    - assets/ficons/cardManagement/
+    - assets/ficons/digitalFinance/
+    - assets/ficons/cashWithdrawal/
+    - assets/ficons/entertainmentServices/
+    - assets/ficons/otherServices/
+    - assets/ficons/accountManagement/
+
+  fonts:
+    - family: Appicons
+      fonts:
+        - asset: assets/fonts/Appicons.ttf

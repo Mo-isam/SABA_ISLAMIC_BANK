@@ -1,0 +1,894 @@
+{
+  "accountManagement": "Account Management",
+  "@accountManagement": {
+    "description": "Account Management"
+  },
+  "accountMerchantNo": "Account Merchant NO.",
+  "@accountMerchantNo": {
+    "description": "Account Merchant No"
+  },
+  "accountNo": "Account NO.",
+  "@accountNo": {
+    "description": "Account No"
+  },
+  "accountStatement": "ACCOUNT STATEMENT",
+  "@accountStatement": {
+    "description": "Account Statement"
+  },
+  "accountStatementDetailed": "Account statement (with filtering and exporting)",
+  "@accountStatementDetailed": {
+    "description": "Account Statement Detailed"
+  },
+  "accountTypeCurrent": "Current",
+  "@accountTypeCurrent": {
+    "description": "Account Type Current"
+  },
+  "add": "ADD",
+  "@add": {
+    "description": "Add"
+  },
+  "addAlert": "Add Alert",
+  "@addAlert": {
+    "description": "Add Alert"
+  },
+  "addNewCashier": "ADD NEW CASHIER",
+  "@addNewCashier": {
+    "description": "Add New Cashier"
+  },
+  "adsl": "ADSL",
+  "@adsl": {
+    "description": "Adsl"
+  },
+  "alternativeAtmCard": "Alternative ATM Card",
+  "@alternativeAtmCard": {
+    "description": "Alternative Atm Card"
+  },
+  "amount": "Amount",
+  "@amount": {
+    "description": "Amount"
+  },
+  "applications": "Applications",
+  "@applications": {
+    "description": "Applications"
+  },
+  "areYouSure": "Are you sure?",
+  "@areYouSure": {
+    "description": "Are You Sure"
+  },
+  "atmCards": "ATM Cards",
+  "@atmCards": {
+    "description": "Atm Cards"
+  },
+  "atmWithdrawalS": "(ATM Withdrawal) S",
+  "@atmWithdrawalS": {
+    "description": "Atm Withdrawal S"
+  },
+  "atmWithdrawalY": "(ATM Withdrawal) Y",
+  "@atmWithdrawalY": {
+    "description": "Atm Withdrawal Y"
+  },
+  "availableBalance": "Available Balance",
+  "@availableBalance": {
+    "description": "Available Balance"
+  },
+  "bankGuaranteeFullCover": "Bank Guarantee Issuance (100% cash margin with limit)",
+  "@bankGuaranteeFullCover": {
+    "description": "Bank Guarantee Full Cover"
+  },
+  "banking": "Currency Exchange",
+  "@banking": {
+    "description": "Banking"
+  },
+  "bankingServiceRequests": "Banking Service Requests",
+  "@bankingServiceRequests": {
+    "description": "Banking Service Requests"
+  },
+  "bankingServices": "Banking Services",
+  "@bankingServices": {
+    "description": "Banking Services"
+  },
+  "beneficiaryMobile": "Beneficiary’s Mobile",
+  "@beneficiaryMobile": {
+    "description": "Beneficiary Mobile"
+  },
+  "beneficiaryMobileNo": "Beneficiary’s Mobile NO.",
+  "@beneficiaryMobileNo": {
+    "description": "Beneficiary Mobile No"
+  },
+  "billNo": "Bill NO.",
+  "@billNo": {
+    "description": "Bill No"
+  },
+  "cancel": "CANCEL",
+  "@cancel": {
+    "description": "Cancel"
+  },
+  "cancelTransfer": "Cancel Transfer",
+  "@cancelTransfer": {
+    "description": "Cancel Transfer"
+  },
+  "cardManagement": "Card Management",
+  "@cardManagement": {
+    "description": "Card Management"
+  },
+  "cashWithdrawal": "Cash Withdrawal",
+  "@cashWithdrawal": {
+    "description": "Cash Withdrawal"
+  },
+  "changeAndPayYemenInternetPackage": "Change & Pay Yemen Internet Package",
+  "@changeAndPayYemenInternetPackage": {
+    "description": "Change And Pay Yemen Internet Package"
+  },
+  "changeAndPayYemenVoicePackage": "Change & Pay Yemen Voice Package",
+  "@changeAndPayYemenVoicePackage": {
+    "description": "Change And Pay Yemen Voice Package"
+  },
+  "changeConfirmationCode": "Change Confirmation Code",
+  "@changeConfirmationCode": {
+    "description": "Change Confirmation Code"
+  },
+  "changeLanguage": "Change Language",
+  "@changeLanguage": {
+    "description": "Change Language"
+  },
+  "changeYemenPackages": "Change Yemen Packages",
+  "@changeYemenPackages": {
+    "description": "Change Yemen Packages"
+  },
+  "chequeBook": "Cheque Book",
+  "@chequeBook": {
+    "description": "Cheque Book"
+  },
+  "chequeBooksNo": "Cheque Books NO.",
+  "@chequeBooksNo": {
+    "description": "Cheque Books No"
+  },
+  "chooseAccount": "Choose account",
+  "@chooseAccount": {
+    "description": "Choose Account"
+  },
+  "choosePoint": "Choose Point..",
+  "@choosePoint": {
+    "description": "Choose Point"
+  },
+  "commercialElectricityBills": "Commercial Electricity Bills",
+  "@commercialElectricityBills": {
+    "description": "Commercial Electricity Bills"
+  },
+  "confirm": "CONFIRM",
+  "@confirm": {
+    "description": "Confirm"
+  },
+  "confirmReactivatePoint": "Are you sure you want to reactivate the point?",
+  "@confirmReactivatePoint": {
+    "description": "Confirm Reactivate Point"
+  },
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Create Account"
+  },
+  "creditCards": "Credit Cards",
+  "@creditCards": {
+    "description": "Credit Cards"
+  },
+  "currencyRatesIndex": "Exchange Rates Index",
+  "@currencyRatesIndex": {
+    "description": "Currency Rates Index"
+  },
+  "customerService": "Customer Service",
+  "@customerService": {
+    "description": "Customer Service"
+  },
+  "digitalFinance": "Digital Finance",
+  "@digitalFinance": {
+    "description": "Digital Finance"
+  },
+  "editCardLimit": "Edit Card Limit",
+  "@editCardLimit": {
+    "description": "Edit Card Limit"
+  },
+  "editPoint": "Edit Point..",
+  "@editPoint": {
+    "description": "Edit Point"
+  },
+  "electricity": "ELECTRICITY",
+  "@electricity": {
+    "description": "Electricity"
+  },
+  "electronicCards": "Electronic Cards",
+  "@electronicCards": {
+    "description": "Electronic Cards"
+  },
+  "electronicsCard": "Electronics Card",
+  "@electronicsCard": {
+    "description": "Electronics Card"
+  },
+  "enterSabaCashNumber": "Enter Saba Cash Number",
+  "@enterSabaCashNumber": {
+    "description": "Enter Saba Cash Number"
+  },
+  "enterTransferNumber": "Enter Transfer Number",
+  "@enterTransferNumber": {
+    "description": "Enter Transfer Number"
+  },
+  "entertainmentServices": "Entertainment Services",
+  "@entertainmentServices": {
+    "description": "Entertainment Services"
+  },
+  "externalTransfers": "External Transfers",
+  "@externalTransfers": {
+    "description": "External Transfers"
+  },
+  "fiberInternet": "Fiber Internet",
+  "@fiberInternet": {
+    "description": "Fiber Internet"
+  },
+  "financialPosition": "Financial Position",
+  "@financialPosition": {
+    "description": "Financial Position"
+  },
+  "fingerprintLogin": "Fingerprint",
+  "@fingerprintLogin": {
+    "description": "Fingerprint Login"
+  },
+  "foreignTransferTitle": "Foreign Transfer..",
+  "@foreignTransferTitle": {
+    "description": "Foreign Transfer Title"
+  },
+  "foreignTransfers": "Foreign Transfers",
+  "@foreignTransfers": {
+    "description": "Foreign Transfers"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot Password"
+  },
+  "fromAccount": "From account",
+  "@fromAccount": {
+    "description": "From Account"
+  },
+  "fromDate": "From",
+  "@fromDate": {
+    "description": "From Date"
+  },
+  "games": "Games",
+  "@games": {
+    "description": "Games"
+  },
+  "governmentElectricityBills": "Government Electricity Bills",
+  "@governmentElectricityBills": {
+    "description": "Government Electricity Bills"
+  },
+  "hello": "Hello, Please login to your account",
+  "@hello": {
+    "description": "Hello"
+  },
+  "helloWorld": "Hello World!",
+  "@helloWorld": {
+    "description": "Hello World"
+  },
+  "inquireCardBalance": "Inquire Card Balance",
+  "@inquireCardBalance": {
+    "description": "Inquire Card Balance"
+  },
+  "inquireMyCards": "Inquiry about My Cards",
+  "@inquireMyCards": {
+    "description": "Inquire My Cards"
+  },
+  "inquireTransferStatus": "Inquire about Transfer Status",
+  "@inquireTransferStatus": {
+    "description": "Inquire Transfer Status"
+  },
+  "internet": "Internet",
+  "@internet": {
+    "description": "Internet"
+  },
+  "internetAndLandline": "Internet & Landline",
+  "@internetAndLandline": {
+    "description": "Internet And Landline"
+  },
+  "internetCards": "Internet Cards",
+  "@internetCards": {
+    "description": "Internet Cards"
+  },
+  "investNow": "Invest Now",
+  "@investNow": {
+    "description": "Invest Now"
+  },
+  "labbaikDeposit": "Labbaik Deposit",
+  "@labbaikDeposit": {
+    "description": "Labbaik Deposit"
+  },
+  "landline": "Landline",
+  "@landline": {
+    "description": "Landline"
+  },
+  "linkMyAccountWithCard": "Link My Account with Card",
+  "@linkMyAccountWithCard": {
+    "description": "Link My Account With Card"
+  },
+  "loginButton": "Login",
+  "@loginButton": {
+    "description": "Login Button"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout"
+  },
+  "managing": "Managing",
+  "@managing": {
+    "description": "Managing"
+  },
+  "maxBankStatementInterval": "Max Bank Statement interval is 30 Days",
+  "@maxBankStatementInterval": {
+    "description": "Max Bank Statement Interval"
+  },
+  "nameOfBeneficiary": "Name of beneficiary",
+  "@nameOfBeneficiary": {
+    "description": "Name Of Beneficiary"
+  },
+  "nameOfBeneficiaryCash": "Name of Beneficiary",
+  "@nameOfBeneficiaryCash": {
+    "description": "Name Of Beneficiary Cash"
+  },
+  "nameOfPoint": "NAME OF POINT:",
+  "@nameOfPoint": {
+    "description": "Name Of Point"
+  },
+  "newCashier": "New Cashier..",
+  "@newCashier": {
+    "description": "New Cashier"
+  },
+  "no": "NO.",
+  "@no": {
+    "description": "No"
+  },
+  "offlineLogin": "Offline Login",
+  "@offlineLogin": {
+    "description": "Offline Login"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "Ok"
+  },
+  "onlinePurchase": "Online Purchase",
+  "@onlinePurchase": {
+    "description": "Online Purchasing"
+  },
+  "openSubAccount": "Open sub-account",
+  "@openSubAccount": {
+    "description": "Open Sub Account"
+  },
+  "operationSuccessful": "Thank You.. The operation was successful",
+  "@operationSuccessful": {
+    "description": "Operation Successful"
+  },
+  "operationsLog": "Operations Log",
+  "@operationsLog": {
+    "description": "Operations Log / Transaction History"
+  },
+  "otherServices": "Other Services",
+  "@otherServices": {
+    "description": "Other Services"
+  },
+  "ourSocialMediaPages": "Our Pages on Social Media",
+  "@ourSocialMediaPages": {
+    "description": "Our Social Media Pages"
+  },
+  "paid": "Paid",
+  "@paid": {
+    "description": "Paid"
+  },
+  "papers": "Papers",
+  "@papers": {
+    "description": "Papers"
+  },
+  "passwordPlaceholder": "Enter Password",
+  "@passwordPlaceholder": {
+    "description": "Password Placeholder"
+  },
+  "pay": "PAY",
+  "@pay": {
+    "description": "Pay"
+  },
+  "payCashTransferToAccount": "Pay Cash Transfer to Account",
+  "@payCashTransferToAccount": {
+    "description": "Pay Cash Transfer To Account"
+  },
+  "payElectricityBill": "Payment Electricity Bill",
+  "@payElectricityBill": {
+    "description": "Pay Electricity Bill"
+  },
+  "payFinancingInstallments": "Pay Financing Installments",
+  "@payFinancingInstallments": {
+    "description": "Pay Financing Installments"
+  },
+  "payNetAdsl": "Payment Net ADSL",
+  "@payNetAdsl": {
+    "description": "Pay Net Adsl"
+  },
+  "payPackages": "Pay Packages",
+  "@payPackages": {
+    "description": "Pay Packages"
+  },
+  "payPurchaseTitle": "Pay Purchase..",
+  "@payPurchaseTitle": {
+    "description": "Pay Purchase Title"
+  },
+  "payPurchasesTitle": "Pay purchases..",
+  "@payPurchasesTitle": {
+    "description": "Pay Purchases Title"
+  },
+  "payTransferToAccount": "Pay Transfer to Account",
+  "@payTransferToAccount": {
+    "description": "Pay Transfer To Account"
+  },
+  "payments": "Payments",
+  "@payments": {
+    "description": "Payments"
+  },
+  "paymentsServices": "Payments Services",
+  "@paymentsServices": {
+    "description": "Payments Services"
+  },
+  "paymentsTitle": "Payments..",
+  "@paymentsTitle": {
+    "description": "Payments Title"
+  },
+  "permanentCardSuspension": "Permanent Card Suspension",
+  "@permanentCardSuspension": {
+    "description": "Permanent Card Suspension"
+  },
+  "phone": "Phone",
+  "@phone": {
+    "description": "Phone"
+  },
+  "phoneNo": "Phone NO.",
+  "@phoneNo": {
+    "description": "Phone No"
+  },
+  "pioneers": "Pioneers",
+  "@pioneers": {
+    "description": "Pioneers"
+  },
+  "pleaseLogin": "Please login to your account",
+  "@pleaseLogin": {
+    "description": "Please Login"
+  },
+  "point": "POINT",
+  "@point": {
+    "description": "Point"
+  },
+  "pointActivated": "Your Point Activated",
+  "@pointActivated": {
+    "description": "Point Activated"
+  },
+  "pointNoDefault": "Point NO.. Default..",
+  "@pointNoDefault": {
+    "description": "Point No Default"
+  },
+  "pointsReports": "POINTS REPORTS",
+  "@pointsReports": {
+    "description": "Points Reports"
+  },
+  "postpaidSabafonPackages": "Postpaid Sabafon Packages",
+  "@postpaidSabafonPackages": {
+    "description": "Postpaid Sabafon Packages"
+  },
+  "postpaidYemenMobilePackages": "Postpaid Yemen Mobile Packages",
+  "@postpaidYemenMobilePackages": {
+    "description": "Postpaid Yemen Mobile Packages"
+  },
+  "postpaidYouPackages": "Postpaid YOU Packages",
+  "@postpaidYouPackages": {
+    "description": "Postpaid You Packages"
+  },
+  "prepaidSabafonPackages": "Prepaid Sabafon Packages",
+  "@prepaidSabafonPackages": {
+    "description": "Prepaid Sabafon Packages"
+  },
+  "prepaidYemenMobilePackages": "Prepaid Yemen Mobile Packages",
+  "@prepaidYemenMobilePackages": {
+    "description": "Prepaid Yemen Mobile Packages"
+  },
+  "prepaidYouPackages": "Prepaid YOU Packages",
+  "@prepaidYouPackages": {
+    "description": "Prepaid You Packages"
+  },
+  "privacyAndSecurity": "Privacy & Security",
+  "@privacyAndSecurity": {
+    "description": "Privacy And Security"
+  },
+  "publicElectricityCorporationPrepaid": "Public Electricity Corporation & Prepaid",
+  "@publicElectricityCorporationPrepaid": {
+    "description": "Public Electricity Corporation Prepaid"
+  },
+  "purchaseCode": "Purchase Code",
+  "@purchaseCode": {
+    "description": "Purchase Code"
+  },
+  "readyToPay": "Ready to Pay",
+  "@readyToPay": {
+    "description": "Ready To Pay"
+  },
+  "realEstateInvestmentAndFinance": "Real Estate Investment & Financing",
+  "@realEstateInvestmentAndFinance": {
+    "description": "Real Estate Investment And Finance"
+  },
+  "receiveForeignTransferToAccount": "Receive Foreign Transfer to Account",
+  "@receiveForeignTransferToAccount": {
+    "description": "Receive Foreign Transfer To Account"
+  },
+  "rechargeAndPayment": "Recharge and Payment",
+  "@rechargeAndPayment": {
+    "description": "Recharge and Payment"
+  },
+  "rechargeBalance": "Recharge Balance",
+  "@rechargeBalance": {
+    "description": "Recharge Balance"
+  },
+  "reports": "Reports",
+  "@reports": {
+    "description": "Reports"
+  },
+  "requestAppCancellation": "Request App Deletion",
+  "@requestAppCancellation": {
+    "description": "Request App Cancellation"
+  },
+  "requestBankGuarantee": "Request Bank Guarantee Issuance",
+  "@requestBankGuarantee": {
+    "description": "Request Bank Guarantee"
+  },
+  "requestBankingServices": "Request Banking Services",
+  "@requestBankingServices": {
+    "description": "Request Banking Services"
+  },
+  "requestCardInvoice": "Request Card Invoice",
+  "@requestCardInvoice": {
+    "description": "Request Card Invoice"
+  },
+  "requestCashWithdrawal": "Request Cash Withdrawal",
+  "@requestCashWithdrawal": {
+    "description": "Request Cash Withdrawal"
+  },
+  "requestFinancing": "Request Financing",
+  "@requestFinancing": {
+    "description": "Request Financing"
+  },
+  "requestForeignTransfer": "Request Foreign Transfer",
+  "@requestForeignTransfer": {
+    "description": "Request Foreign Transfer"
+  },
+  "requestInvoice": "Request Invoice",
+  "@requestInvoice": {
+    "description": "Request Invoice"
+  },
+  "requestNewCard": "Request New Card",
+  "@requestNewCard": {
+    "description": "Request New Card"
+  },
+  "requestNewVirtualCard": "Request New Virtual Card",
+  "@requestNewVirtualCard": {
+    "description": "Request New Virtual Card"
+  },
+  "requestTitle": "Request..",
+  "@requestTitle": {
+    "description": "Request Title"
+  },
+  "sabaAfricanBank": "Saba African Bank",
+  "@sabaAfricanBank": {
+    "description": "Saba African Bank"
+  },
+  "sabaExpress": "Saba Express",
+  "@sabaExpress": {
+    "description": "Saba Express"
+  },
+  "sabaExpressTitle": "Saba Express..",
+  "@sabaExpressTitle": {
+    "description": "Saba Express Title"
+  },
+  "sabaPay": "Saba Pay",
+  "@sabaPay": {
+    "description": "Saba Pay"
+  },
+  "sabafonBalance": "Sabafon Balance",
+  "@sabafonBalance": {
+    "description": "Sabafon Balance"
+  },
+  "sabafonCategories": "Sabafon Categories",
+  "@sabafonCategories": {
+    "description": "Sabafon Categories"
+  },
+  "save": "SAVE",
+  "@save": {
+    "description": "Save"
+  },
+  "savePdf": "SAVE PDF",
+  "@savePdf": {
+    "description": "Save Pdf"
+  },
+  "savePdfOrSendEmail": "You Can Save PDF or Send it to Email",
+  "@savePdfOrSendEmail": {
+    "description": "Save Pdf Or Send Email"
+  },
+  "selectPointNo": "Select Point NO.",
+  "@selectPointNo": {
+    "description": "Select Point No"
+  },
+  "send": "SEND",
+  "@send": {
+    "description": "Send"
+  },
+  "sendByTitle": "Send by..",
+  "@sendByTitle": {
+    "description": "Send By Title"
+  },
+  "sendCashTransfersByName": "Send Cash Transfers by Name",
+  "@sendCashTransfersByName": {
+    "description": "Send Cash Transfers By Name"
+  },
+  "sendEmail": "SEND EMAIL",
+  "@sendEmail": {
+    "description": "Send Email"
+  },
+  "sendMoneyToSomalia": "Send Money to Somalia..",
+  "@sendMoneyToSomalia": {
+    "description": "Send Money To Somalia"
+  },
+  "sendMoneyToYemen": "Send Money to Yemen..",
+  "@sendMoneyToYemen": {
+    "description": "Send Money To Yemen"
+  },
+  "sendShiftTransfers": "Send Shift Transfers",
+  "@sendShiftTransfers": {
+    "description": "Send Shift Transfers"
+  },
+  "sendToTheWorldByTitle": "Send to the world by..",
+  "@sendToTheWorldByTitle": {
+    "description": "Send To The World By Title"
+  },
+  "sendTransfer": "Send Transfer",
+  "@sendTransfer": {
+    "description": "Send Transfer"
+  },
+  "sendWesternUnionTransfers": "Send Western Union Transfers",
+  "@sendWesternUnionTransfers": {
+    "description": "Send Western Union Transfers"
+  },
+  "sendingCash": "SENDING CASH",
+  "@sendingCash": {
+    "description": "Sending Cash"
+  },
+  "sendingCashWireToName": "Sending Cash Wire To Name",
+  "@sendingCashWireToName": {
+    "description": "Sending Cash Wire To Name"
+  },
+  "servicesTitle": "Services..",
+  "@servicesTitle": {
+    "description": "Services Title"
+  },
+  "shareApplication": "Share Application",
+  "@shareApplication": {
+    "description": "Share Application"
+  },
+  "shift": "SHIFT",
+  "@shift": {
+    "description": "Shift"
+  },
+  "sibaPay": "Saba Pay",
+  "@sibaPay": {
+    "description": "Saba Pay"
+  },
+  "sibaRemit": "Saba Remit",
+  "@sibaRemit": {
+    "description": "Saba Remit"
+  },
+  "somalia": "SOMALIA",
+  "@somalia": {
+    "description": "Somalia"
+  },
+  "statementTitle": "Statement..",
+  "@statementTitle": {
+    "description": "Statement Title"
+  },
+  "statusOfTransfer": "The status of transfer",
+  "@statusOfTransfer": {
+    "description": "Status Of Transfer"
+  },
+  "stopPoint": "Stop Point",
+  "@stopPoint": {
+    "description": "Stop Point"
+  },
+  "supportAndHelp": "Support & Help",
+  "@supportAndHelp": {
+    "description": "Support And Help"
+  },
+  "suspensionAtmCard": "Suspension ATM Card",
+  "@suspensionAtmCard": {
+    "description": "Suspension Atm Card"
+  },
+  "temporaryCardSuspension": "Temporary Card Suspension",
+  "@temporaryCardSuspension": {
+    "description": "Temporary Card Suspension"
+  },
+  "termsAndConditions": "Terms & Conditions",
+  "@termsAndConditions": {
+    "description": "Terms And Conditions"
+  },
+  "thankYou": "Thank You..",
+  "@thankYou": {
+    "description": "Thank You"
+  },
+  "theFees": "The Fees",
+  "@theFees": {
+    "description": "The Fees"
+  },
+  "thisTransfer": "This Transfer ",
+  "@thisTransfer": {
+    "description": "This Transfer"
+  },
+  "toAccount": "To account",
+  "@toAccount": {
+    "description": "To Account"
+  },
+  "toDate": "To",
+  "@toDate": {
+    "description": "To Date"
+  },
+  "topUpCardBalance": "Top-up Card Balance",
+  "@topUpCardBalance": {
+    "description": "Top Up Card Balance"
+  },
+  "transfer": "TRANSFER",
+  "@transfer": {
+    "description": "Transfer"
+  },
+  "transferBetweenMyAccounts": "Transfer between my accounts",
+  "@transferBetweenMyAccounts": {
+    "description": "Transfer Between My Accounts"
+  },
+  "transferCancel": "TRANSFER CANCELLED",
+  "@transferCancel": {
+    "description": "Transfer Cancel"
+  },
+  "transferNo": "Transfer NO.",
+  "@transferNo": {
+    "description": "Transfer No"
+  },
+  "transferStatus": "TRANSFER STATUS",
+  "@transferStatus": {
+    "description": "Transfer Status"
+  },
+  "transferThroughAccount": "Transfer Through Account",
+  "@transferThroughAccount": {
+    "description": "Transfer Through Account"
+  },
+  "transferTitle": "Transfer..",
+  "@transferTitle": {
+    "description": "Transfer Title"
+  },
+  "transferToAnotherAccount": "Transfer To Another Account",
+  "@transferToAnotherAccount": {
+    "description": "Transfer To Another Account"
+  },
+  "transferToAnotherCustomerAccount": "Transfer to another customer account",
+  "@transferToAnotherCustomerAccount": {
+    "description": "Transfer To Another Customer Account"
+  },
+  "transferToBanks": "Transfer to Banks",
+  "@transferToBanks": {
+    "description": "Transfer To Banks"
+  },
+  "transferToWallets": "Transfer to Wallets",
+  "@transferToWallets": {
+    "description": "Transfer To Wallets"
+  },
+  "transfersToBanksAndWallets": "Transfers to Banks & Electronic Wallets",
+  "@transfersToBanksAndWallets": {
+    "description": "Transfers To Banks And Wallets"
+  },
+  "unifiedFastTransfers": "Unified Fast Transfers",
+  "@unifiedFastTransfers": {
+    "description": "Unified Fast Transfers"
+  },
+  "updateApplication": "Update Application",
+  "@updateApplication": {
+    "description": "Update Application"
+  },
+  "useFingerprintForLogin": "Use Fingerprint for Login",
+  "@useFingerprintForLogin": {
+    "description": "Use Fingerprint For Login"
+  },
+  "useFingerprintToConfirmTransactions": "Use Fingerprint to Confirm Transactions",
+  "@useFingerprintToConfirmTransactions": {
+    "description": "Use Fingerprint To Confirm Transactions"
+  },
+  "usernamePlaceholder": "Enter Username",
+  "@usernamePlaceholder": {
+    "description": "Username Placeholder"
+  },
+  "water": "Water",
+  "@water": {
+    "description": "Water"
+  },
+  "waterAndElectricityBills": "Water & Electricity Bills",
+  "@waterAndElectricityBills": {
+    "description": "Water And Electricity Bills"
+  },
+  "waterBills": "Water Bills",
+  "@waterBills": {
+    "description": "Water Bills"
+  },
+  "websurferInternetCards": "Websurfer Internet Cards",
+  "@websurferInternetCards": {
+    "description": "Websurfer Internet Cards"
+  },
+  "welcomeMessage": "Always Welcome",
+  "@welcomeMessage": {
+    "description": "Welcome Message"
+  },
+  "willStopPointNo": "You will stop point NO",
+  "@willStopPointNo": {
+    "description": "Will Stop Point No"
+  },
+  "wireToName": "Wire to name",
+  "@wireToName": {
+    "description": "Wire To Name"
+  },
+  "withdrawCardBalance": "Withdraw Balance from Card",
+  "@withdrawCardBalance": {
+    "description": "Withdraw Card Balance"
+  },
+  "withdrawTransferWithoutCardATM": "Cardless Cash Withdrawal via ATM",
+  "@withdrawTransferWithoutCardATM": {
+    "description": "Withdraw Transfer Without Card A T M"
+  },
+  "writeYourEmailAddress": "Write Your Email Address",
+  "@writeYourEmailAddress": {
+    "description": "Write Your Email Address"
+  },
+  "yBalance": "Y Balance",
+  "@yBalance": {
+    "description": "Y Balance"
+  },
+  "yFawri": "Y-Fawri",
+  "@yFawri": {
+    "description": "Y Fawri"
+  },
+  "yPackages": "Y Packages",
+  "@yPackages": {
+    "description": "Y Packages"
+  },
+  "yemen": "YEMEN",
+  "@yemen": {
+    "description": "Yemen"
+  },
+  "yemenCallCredit": "Yemen Call Credit",
+  "@yemenCallCredit": {
+    "description": "Yemen Call Credit"
+  },
+  "yemenMobile": "Yemen Mobile",
+  "@yemenMobile": {
+    "description": "Yemen Mobile"
+  },
+  "yemenPackages": "Yemen Packages",
+  "@yemenPackages": {
+    "description": "Yemen Packages"
+  },
+  "yemenServices": "Yemen Services",
+  "@yemenServices": {
+    "description": "Yemen Services"
+  },
+  "yemenWifiService": "Yemen Wi-Fi",
+  "@yemenWifiService": {
+    "description": "Yemen Wifi Service"
+  },
+  "youBalance": "YOU Balance",
+  "@youBalance": {
+    "description": "You Balance"
+  },
+  "youPostpaid": "YOU Postpaid",
+  "@youPostpaid": {
+    "description": "You Postpaid"
+  }
+}
